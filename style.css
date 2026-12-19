@@ -100,14 +100,6 @@ h1{font-size:clamp(2.6rem,10vw,5rem);margin:0 0 1rem;letter-spacing:-.04em;
 .skills dd{margin:0;color:var(--muted);font-size:.93rem}
 .sub{margin:2rem 0 .5rem;font-size:1.15rem}
 
-/* projetos */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:1rem;margin-top:1.2rem}
-.grid>p{grid-column:1/-1;margin:0}
-.card{display:flex;flex-direction:column;gap:.5rem;padding:1.2rem;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);color:var(--text);transition:.2s}
-.card:hover{transform:translateY(-4px);border-color:var(--accent);background:var(--card-hi);text-decoration:none}
-.card h3{margin:0;font-size:1.05rem;color:var(--accent)}
-.card p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
-.meta{display:flex;gap:1rem;font-size:.82rem;color:var(--muted)}
 
 footer{text-align:center;padding:2rem 1rem calc(2rem + env(safe-area-inset-bottom));color:var(--muted);font-size:.85rem;border-top:1px solid var(--border)}
 

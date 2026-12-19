@@ -1,20 +1,20 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
-/* idioma (PT-BR / EN) */
+/* idioma: inglês é o padrão (HTML); português via dicionário */
 const lang = (() => {
-  const EN = window.I18N_EN || {}, UI = window.I18N_UI || {};
+  const PT = window.I18N_PT || {}, UI = window.I18N_UI || {};
   const nodes = [...document.querySelectorAll("[data-i18n]")];
   const wa = document.getElementById("wa"), btn = document.querySelector(".menu-btn");
-  let current = "pt";
+  let current = "en";
   function apply(l) {
-    current = l === "en" ? "en" : "pt";
-    document.documentElement.lang = current === "en" ? "en" : "pt-BR";
+    current = l === "pt" ? "pt" : "en";
+    document.documentElement.lang = current === "pt" ? "pt-BR" : "en";
     nodes.forEach(el => {
-      if (el.dataset.pt === undefined) el.dataset.pt = el.innerHTML;
-      el.innerHTML = current === "en" && EN[el.dataset.i18n] ? EN[el.dataset.i18n] : el.dataset.pt;
+      if (el.dataset.en === undefined) el.dataset.en = el.innerHTML;
+      el.innerHTML = current === "pt" && PT[el.dataset.i18n] ? PT[el.dataset.i18n] : el.dataset.en;
     });
     document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === current));
-    const ui = UI[current] || UI.pt;
+    const ui = UI[current];
     if (wa) wa.href = "https://wa.me/5554992451227?text=" + ui.wa;
     const stats = document.querySelector(".stats"); if (stats) stats.setAttribute("aria-label", ui.stats);
     if (btn) btn.setAttribute("aria-label", btn.getAttribute("aria-expanded") === "true" ? ui.close : ui.open);
@@ -23,8 +23,7 @@ const lang = (() => {
   document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => apply(b.dataset.lang)));
   let initial = new URLSearchParams(location.search).get("lang");
   try { initial = initial || localStorage.getItem("lang"); } catch (e) {}
-  initial = initial || ((navigator.language || "pt").toLowerCase().startsWith("pt") ? "pt" : "en");
-  if (initial === "en") apply("en");
+  if (initial === "pt") apply("pt");
   return () => current;
 })();
 
@@ -34,7 +33,7 @@ const lang = (() => {
   if (!btn || !nav) return;
   const set = open => {
     nav.classList.toggle("open", open); btn.setAttribute("aria-expanded", open);
-    const ui = (window.I18N_UI || {})[lang()] || { open: "Abrir menu", close: "Fechar menu" };
+    const ui = (window.I18N_UI || {})[lang()] || { open: "Open menu", close: "Close menu" };
     btn.setAttribute("aria-label", open ? ui.close : ui.open);
   };
   btn.addEventListener("click", () => set(!nav.classList.contains("open")));

@@ -19,12 +19,34 @@ const lang = (() => {
     const stats = document.querySelector(".stats"); if (stats) stats.setAttribute("aria-label", ui.stats);
     if (btn) btn.setAttribute("aria-label", btn.getAttribute("aria-expanded") === "true" ? ui.close : ui.open);
     try { localStorage.setItem("lang", current); } catch (e) {}
+    if (window.refreshThemeLabel) window.refreshThemeLabel();
   }
   document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => apply(b.dataset.lang)));
   let initial = new URLSearchParams(location.search).get("lang");
   try { initial = initial || localStorage.getItem("lang"); } catch (e) {}
   if (initial === "pt") apply("pt");
   return () => current;
+})();
+
+/* tema claro / escuro */
+(() => {
+  const root = document.documentElement, btn = document.querySelector(".theme-btn"), meta = document.querySelector('meta[name="theme-color"]');
+  if (!btn) return;
+  const LABEL = { en: { light: "Switch to light theme", dark: "Switch to dark theme" }, pt: { light: "Mudar para o tema claro", dark: "Mudar para o tema escuro" } };
+  const current = () => root.dataset.theme || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+  function paint() {
+    const t = current();
+    btn.setAttribute("aria-label", LABEL[lang()][t === "dark" ? "light" : "dark"]);
+    if (meta) meta.setAttribute("content", t === "light" ? "#f7f9fc" : "#0b0f17");
+  }
+  window.refreshThemeLabel = paint;
+  btn.addEventListener("click", () => {
+    const next = current() === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    try { localStorage.setItem("theme", next); } catch (e) {}
+    paint();
+  });
+  paint();
 })();
 
 /* menu mobile */

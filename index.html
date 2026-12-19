@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Eduardo Travi — Portfólio</title>
-  <meta name="description" content="Portfólio de Eduardo Travi: projetos, habilidades e contato.">
+  <title>Eduardo Travi — Engenheiro de Software Sênior | Full Stack</title>
+  <meta name="description" content="Eduardo Travi, engenheiro de software full stack sênior (Java, Spring Boot, React) com foco em meios de pagamento. Portfólio, experiência e projetos.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,6 +12,7 @@
     <a class="brand" href="#top">eduardotravi</a>
     <nav>
       <a href="#sobre">Sobre</a>
+      <a href="#experiencia">Experiência</a>
       <a href="#habilidades">Habilidades</a>
       <a href="#projetos">Projetos</a>
       <a href="#contato">Contato</a>
@@ -20,52 +21,100 @@
 
   <main id="top">
     <section class="hero">
-      <p class="eyebrow">Olá, eu sou</p>
+      <p class="eyebrow">Engenheiro de Software Sênior · Full Stack</p>
       <h1>Eduardo Travi</h1>
-      <p class="lead">Desenvolvedor focado em construir software simples, útil e bem feito.</p>
+      <p class="lead">Java, Spring Boot e React em plataformas de <strong>meios de pagamento</strong> e risco, em ambiente regulado.</p>
+      <p class="loc">Caxias do Sul, RS · Remoto</p>
       <div class="actions">
-        <a class="btn primary" href="#projetos">Ver projetos</a>
+        <a class="btn primary" href="#experiencia">Ver experiência</a>
+        <a class="btn" href="https://www.linkedin.com/in/eduardo-travi" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn" href="https://github.com/eduardotravi" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>
 
+    <section class="stats" aria-label="Resultados em destaque">
+      <div><strong>6 anos</strong><span>de experiência full stack</span></div>
+      <div><strong>50+</strong><span>analistas usando a plataforma</span></div>
+      <div><strong>−40%</strong><span>tempo de carregamento das telas mais usadas</span></div>
+      <div><strong>−30%</strong><span>tempo de tratamento de cada caso</span></div>
+    </section>
+
     <section id="sobre">
       <h2>Sobre mim</h2>
-      <!-- EDITE: conte sua história em 2–3 frases -->
-      <p>Sou apaixonado por tecnologia e por transformar ideias em produtos que funcionam. Gosto de aprender continuamente, trabalhar em equipe e entregar código limpo e fácil de manter.</p>
+      <p>Engenheiro de software sênior com foco em meios de pagamento desde 2024. Na PagoNxt (grupo Santander), desenvolvo a plataforma de risco de adquirência da Getnet, com React/TypeScript e microsserviços Java/Spring Boot em produção (Kubernetes, OpenShift, Azure).</p>
+      <p>Antes disso, passei 4 anos em e-commerce B2B/B2C, com integrações a ERPs, gateways de pagamento e serviços de frete.</p>
+    </section>
+
+    <section id="experiencia">
+      <h2>Experiência</h2>
+      <ol class="timeline">
+        <li>
+          <div class="job-head"><h3>Engenheiro de Software Full Stack Sênior</h3><span class="date">dez/2024 – atual</span></div>
+          <p class="org">CWI Software · atuando na PagoNxt (a Santander company) · Remoto, com time em Madri</p>
+          <p>Plataforma de risco de adquirência da Getnet, usada por 50+ analistas para credenciar e monitorar estabelecimentos, investigar transações suspeitas e controlar exposição.</p>
+          <ul>
+            <li>Reduzi em ~30% o tempo de tratamento de cada caso ao unificar em uma única tela fluxos que dependiam de várias etapas e sistemas paralelos.</li>
+            <li>Reduzi em ~40% o tempo de carregamento das telas de maior volume, otimizando consultas Oracle/MongoDB e a renderização em React.</li>
+            <li>Eliminei 4 etapas manuais da operação, automatizando-as dentro do próprio serviço.</li>
+            <li>Modernizo a plataforma legada para React/TypeScript e microsserviços Java/Spring Boot, sem interromper a operação.</li>
+            <li>Desenvolvo APIs REST e integrações com RabbitMQ (retry, reprocessamento, controle de acesso e rastreabilidade exigida pela regulação).</li>
+            <li>Entrego até produção com testes (JUnit, Mockito, Jest), CI/CD (Jenkins, GitLab CI, GitHub Actions) e deploy em Kubernetes/OpenShift.</li>
+          </ul>
+          <ul class="chips small"><li>Java</li><li>Spring Boot</li><li>React</li><li>TypeScript</li><li>Oracle</li><li>MongoDB</li><li>RabbitMQ</li><li>Azure</li><li>Kubernetes</li><li>OpenShift</li></ul>
+        </li>
+        <li>
+          <div class="job-head"><h3>Full Stack Developer</h3><span class="date">nov/2022 – dez/2024</span></div>
+          <p class="org">Avanti E-commerce &amp; Digital Marketing · Florianópolis, SC</p>
+          <ul>
+            <li>Conduzi 6 implantações completas de lojas B2B e B2C, do escopo com o cliente à entrada em produção.</li>
+            <li>Desenvolvi vitrine, página de produto e checkout em React, com foco em conversão e estabilidade.</li>
+            <li>Projetei middlewares em Node.js (Koa.js, Express) integrando lojas a ERPs, gateways de pagamento e serviços de frete.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="job-head"><h3>Full Stack Developer</h3><span class="date">dez/2021 – nov/2022</span></div>
+          <p class="org">Norden · Caxias do Sul, RS</p>
+          <ul><li>Desenvolvi e mantive lojas VTEX em produção para clientes de varejo (VTEX IO, VTEX CMS, VTEX Services).</li></ul>
+        </li>
+        <li>
+          <div class="job-head"><h3>Full Stack Developer</h3><span class="date">set/2020 – set/2021</span></div>
+          <p class="org">Rede SENAI-RS de Institutos de Tecnologia e Inovação · Caxias do Sul, RS</p>
+          <ul><li>Aplicações web internas de ponta a ponta com React/TypeScript, Java e Node.js, PostgreSQL e Docker, em Scrum.</li></ul>
+        </li>
+      </ol>
     </section>
 
     <section id="habilidades">
       <h2>Habilidades</h2>
-      <!-- EDITE: troque pelas tecnologias que você usa -->
-      <ul class="chips">
-        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li>
-        <li>Git &amp; GitHub</li><li>SQL</li><li>APIs REST</li><li>Linux</li>
-      </ul>
+      <dl class="skills">
+        <dt>Back-end</dt><dd>Java · Spring Boot · APIs REST · Microsserviços · RabbitMQ · Node.js (Express, Koa.js)</dd>
+        <dt>Front-end</dt><dd>React · TypeScript · JavaScript · HTML · CSS · VTEX IO</dd>
+        <dt>Dados e cloud</dt><dd>Oracle · MongoDB · PostgreSQL · SQL · Azure · Kubernetes · OpenShift · Docker</dd>
+        <dt>CI/CD e qualidade</dt><dd>Jenkins · GitLab CI · GitHub Actions · Git · JUnit · Mockito · Jest/Testing Library · Code review · Scrum</dd>
+        <dt>Domínio</dt><dd>Meios de pagamento · Adquirência · Gestão de risco · Prevenção a fraude · Segurança e auditoria</dd>
+        <dt>Idiomas</dt><dd>Português (nativo) · Inglês (avançado) · Espanhol (intermediário)</dd>
+      </dl>
+      <h3 class="sub">Formação</h3>
+      <p><strong>Bacharelado em Ciência da Computação</strong> — Universidade de Caxias do Sul (UCS), 2020 – atual</p>
     </section>
 
     <section id="projetos">
-      <h2>Projetos</h2>
-      <p class="muted">Carregados automaticamente do meu <a href="https://github.com/eduardotravi?tab=repositories" target="_blank" rel="noopener">GitHub</a>.</p>
-      <div id="repos" class="grid" aria-live="polite">
-        <p class="muted">Carregando…</p>
-      </div>
+      <h2>Projetos open source</h2>
+      <p class="muted">Carregados automaticamente do meu <a href="https://github.com/eduardotravi?tab=repositories" target="_blank" rel="noopener">GitHub</a>. Os projetos profissionais acima são de código privado.</p>
+      <div id="repos" class="grid" aria-live="polite"><p class="muted">Carregando…</p></div>
     </section>
 
     <section id="contato">
       <h2>Contato</h2>
-      <p>Vamos conversar? Me encontre no GitHub e abra uma conversa pelos meus projetos.</p>
+      <p>Aberto a conversas sobre engenharia de software, meios de pagamento e oportunidades.</p>
       <div class="actions">
-        <a class="btn primary" href="https://github.com/eduardotravi" target="_blank" rel="noopener">github.com/eduardotravi</a>
-        <!-- EDITE: adicione LinkedIn / e-mail público se quiser -->
+        <a class="btn primary" href="https://www.linkedin.com/in/eduardo-travi" target="_blank" rel="noopener">linkedin.com/in/eduardo-travi</a>
+        <a class="btn" href="https://github.com/eduardotravi" target="_blank" rel="noopener">github.com/eduardotravi</a>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>© <span id="year"></span> Eduardo Travi · Feito com HTML, CSS e JS · Hospedado no GitHub Pages</p>
-  </footer>
-
+  <footer><p>© <span id="year"></span> Eduardo Travi · Hospedado no GitHub Pages</p></footer>
   <script src="script.js"></script>
 </body>
 </html>

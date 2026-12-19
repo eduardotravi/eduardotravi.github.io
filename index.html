@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0f17">
   <title>Eduardo Travi — Engenheiro de Software Sênior | Full Stack</title>
   <meta name="description" content="Eduardo Travi, engenheiro de software full stack sênior (Java, Spring Boot, React) com foco em meios de pagamento. Portfólio, experiência e projetos.">
   <link rel="stylesheet" href="style.css">
@@ -10,7 +11,8 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#top">eduardotravi</a>
-    <nav>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu">
       <a href="#sobre">Sobre</a>
       <a href="#experiencia">Experiência</a>
       <a href="#habilidades">Habilidades</a>
@@ -87,12 +89,12 @@
     <section id="habilidades">
       <h2>Habilidades</h2>
       <dl class="skills">
-        <dt>Back-end</dt><dd>Java · Spring Boot · APIs REST · Microsserviços · RabbitMQ · Node.js (Express, Koa.js)</dd>
-        <dt>Front-end</dt><dd>React · TypeScript · JavaScript · HTML · CSS · VTEX IO</dd>
-        <dt>Dados e cloud</dt><dd>Oracle · MongoDB · PostgreSQL · SQL · Azure · Kubernetes · OpenShift · Docker</dd>
-        <dt>CI/CD e qualidade</dt><dd>Jenkins · GitLab CI · GitHub Actions · Git · JUnit · Mockito · Jest/Testing Library · Code review · Scrum</dd>
-        <dt>Domínio</dt><dd>Meios de pagamento · Adquirência · Gestão de risco · Prevenção a fraude · Segurança e auditoria</dd>
-        <dt>Idiomas</dt><dd>Português (nativo) · Inglês (avançado) · Espanhol (intermediário)</dd>
+        <div><dt>Back-end</dt><dd>Java · Spring Boot · APIs REST · Microsserviços · RabbitMQ · Node.js (Express, Koa.js)</dd></div>
+        <div><dt>Front-end</dt><dd>React · TypeScript · JavaScript · HTML · CSS · VTEX IO</dd></div>
+        <div><dt>Dados e cloud</dt><dd>Oracle · MongoDB · PostgreSQL · SQL · Azure · Kubernetes · OpenShift · Docker</dd></div>
+        <div><dt>CI/CD e qualidade</dt><dd>Jenkins · GitLab CI · GitHub Actions · Git · JUnit · Mockito · Jest/Testing Library · Code review · Scrum</dd></div>
+        <div><dt>Domínio</dt><dd>Meios de pagamento · Adquirência · Gestão de risco · Prevenção a fraude · Segurança e auditoria</dd></div>
+        <div><dt>Idiomas</dt><dd>Português (nativo) · Inglês (avançado) · Espanhol (intermediário)</dd></div>
       </dl>
       <h3 class="sub">Formação</h3>
       <p><strong>Bacharelado em Ciência da Computação</strong> — Universidade de Caxias do Sul (UCS), 2020 – atual</p>

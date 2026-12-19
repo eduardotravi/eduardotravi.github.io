@@ -148,3 +148,10 @@ footer{text-align:center;padding:2rem 1rem calc(2rem + env(safe-area-inset-botto
 
 .lead.headline{max-width:34ch;font-weight:500;color:var(--text);line-height:1.5;margin:0 0 1rem}
 @media (min-width:700px){.lead.headline{max-width:48ch}}
+
+/* sobre / resultados */
+.results{list-style:none;padding:0;margin:.6rem 0 1.2rem;display:grid;gap:.6rem}
+.results li{padding:.8rem 1rem;background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:12px}
+.results strong{color:var(--accent)}
+#sobre p{max-width:70ch}
+.timeline h4{margin:1.1rem 0 .2rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}

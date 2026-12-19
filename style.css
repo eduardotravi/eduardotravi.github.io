@@ -145,3 +145,6 @@ footer{text-align:center;padding:2rem 1rem calc(2rem + env(safe-area-inset-botto
 @media (max-width:380px){
   .actions .btn{flex-basis:100%}
 }
+
+.lead.headline{max-width:34ch;font-weight:500;color:var(--text);line-height:1.5;margin:0 0 1rem}
+@media (min-width:700px){.lead.headline{max-width:48ch}}

@@ -65,8 +65,8 @@ window.I18N_PT = {
   "sk5": "Português (nativo) · Inglês (avançado) · Espanhol (intermediário)",
   "h_edu": "Formação",
   "edu": "<strong>Bacharelado em Ciência da Computação</strong> — Universidade de Caxias do Sul (UCS), 2020 – atual",
-  "h_contact": "Contato",
-  "contact_p": "Aberto a conversas sobre engenharia de software, meios de pagamento e oportunidades.",
+  "h_contact": "Vamos trabalhar juntos",
+  "contact_p": "Precisa de um engenheiro sênior para a sua plataforma de pagamentos, risco ou e-commerce? Atendo projetos freelance e consultoria: aplicações web, APIs REST e microsserviços, integrações com ERPs e gateways de pagamento, otimização de desempenho e modernização de sistemas legados. Conte-me sobre o seu projeto.",
   "foot": "Hospedado no GitHub Pages"
 };
 window.I18N_UI = {

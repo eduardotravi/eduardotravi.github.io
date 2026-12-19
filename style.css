@@ -147,3 +147,12 @@ footer{text-align:center;padding:2rem 1rem calc(2rem + env(safe-area-inset-botto
 .results strong{color:var(--accent)}
 #sobre p{max-width:70ch}
 .timeline h4{margin:1.1rem 0 .2rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+
+/* seletor de idioma */
+.tools{display:flex;align-items:center;gap:.6rem;margin-left:.8rem}
+nav{margin-left:auto}
+.lang{display:inline-flex;padding:3px;border:1px solid var(--border);border-radius:999px;background:var(--card)}
+.lang button{min-width:42px;min-height:34px;padding:0 .7rem;border:0;border-radius:999px;background:transparent;color:var(--muted);font:600 .85rem/1 inherit;font-family:inherit;cursor:pointer;transition:.15s}
+.lang button:hover{color:var(--text)}
+.lang button[aria-pressed="true"]{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--ink)}
+@media (max-width:640px){.tools{margin-left:auto}}
